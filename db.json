@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@test.com",
+      "password": "123456",
+      "role": "admin",
+      "name": "Administrador"
+    },
+    {
+      "id": 2,
+      "email": "user@test.com",
+      "password": "123456",
+      "role": "user",
+      "name": "Usuario"
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1,
+      "userId": 2,
+      "workspace": "Sala A",
+      "date": "2026-06-15",
+      "startHour": "08:00",
+      "endHour": "09:00",
+      "reason": "Sprint Planning",
+      "status": "pending"
+    }
+  ]
+}
